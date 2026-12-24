@@ -13,10 +13,12 @@ window.STORE = {
   products: {
     vacuum: { id:"vacuum", name:"ערכת ואקום ידנית", short:"משאבת ואקום USB + 10 שקיות רב־פעמיות", price:119, compareAt:249, img:"assets/vacuum-sealer.jpg", page:"vacuum.html", badge:"הכי נמכר", buy2:199 },
     herb:   { id:"herb", name:"ערכת עשבי תיבול", short:"3 קפסולות שמירת טריות + מספרי עשבים 5 להבים", price:129, compareAt:189, img:"assets/herb-saver.jpg", page:"herb.html", badge:"", buy2:219 },
-    smoker: { id:"smoker", name:"מעשן קוקטיילים חשמלי", short:"ערכת מתנה + 6 טעמי שבבי עץ", price:199, compareAt:319, img:"assets/cocktail-smoker.webp", page:"smoker.html", badge:"מתנה מושלמת", addonPrice:119 }
+    smoker: { id:"smoker", name:"מעשן קוקטיילים חשמלי", short:"ערכת מתנה + 6 טעמי שבבי עץ", price:199, compareAt:319, img:"assets/cocktail-smoker.webp", page:"smoker.html", badge:"מתנה מושלמת", addonPrice:119 },
+    mason:  { id:"mason", name:"ערכת ואקום לצנצנות", short:"מכשיר ואקום חשמלי + 4 צנצנות זכוכית", price:149, compareAt:229, img:"assets/mason-sealer.jpg", page:"mason.html", badge:"חדש", buy2:259 }
   },
   bundles: {
     fresh: { id:"fresh", name:"ערכת טריות מלאה", short:"ואקום + עשבי תיבול", price:219, compareAt:248, img:"assets/vacuum-sealer.jpg" },
-    all:   { id:"all", name:"החבילה המלאה", short:"ואקום + עשבים + מעשן קוקטיילים", price:339, compareAt:447, img:"assets/cocktail-smoker.webp" }
+    all:   { id:"all", name:"החבילה המלאה", short:"ואקום + עשבים + מעשן קוקטיילים", price:339, compareAt:447, img:"assets/cocktail-smoker.webp" },
+    jars:  { id:"jars", name:"ערכת מטבח מלאה", short:"ואקום ידני + ואקום לצנצנות", price:239, compareAt:268, img:"assets/mason-sealer.jpg" }
   }
 };

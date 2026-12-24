@@ -39,10 +39,10 @@ function renderCart(){
 }
 function headerHTML(){return `<div class="topbar">🚚 משלוח חינם לכל הארץ · תשלום בביט או אשראי · החזרה עד 14 יום</div>
 <header><div class="nav"><a class="logo" href="index.html">${S.name}<span>.</span></a>
-<nav><a href="index.html#products">מוצרים</a><a href="vacuum.html">ואקום</a><a href="herb.html">עשבי תיבול</a><a href="smoker.html">מעשן קוקטיילים</a><a href="about.html">אודות</a></nav>
+<nav><a href="index.html#products">מוצרים</a><a href="vacuum.html">ואקום</a><a href="herb.html">עשבי תיבול</a><a href="smoker.html">מעשן קוקטיילים</a><a href="mason.html">ואקום לצנצנות</a><a href="about.html">אודות</a></nav>
 <button class="cartbtn" onclick="openCart()">🛒 סל (<span id="cartCount">0</span>)</button></div></header>`}
 function footerHTML(){return `<footer><div class="wrap"><div><div class="logo" style="color:#fff">${S.name}<span>.</span></div><p>${S.tagline}</p></div>
-<div><b>קנייה</b><a href="vacuum.html">ערכת ואקום</a><a href="herb.html">ערכת עשבי תיבול</a><a href="smoker.html">מעשן קוקטיילים</a></div>
+<div><b>קנייה</b><a href="vacuum.html">ערכת ואקום</a><a href="herb.html">ערכת עשבי תיבול</a><a href="smoker.html">מעשן קוקטיילים</a><a href="mason.html">ערכת ואקום לצנצנות</a></div>
 <div><b>מידע</b><a href="policy.html">משלוחים והחזרות</a><a href="policy.html#cancel">ביטול עסקה</a><a href="about.html">אודות ויצירת קשר</a></div>
 <div><b>תשלום מאובטח</b><p>ביט · כרטיס אשראי<br>דרך Grow</p></div></div>
 <div class="wrap" style="margin-top:22px;font-size:13px;opacity:.75">© ${new Date().getFullYear()} ${S.name} · כל המחירים כוללים מע״מ ומשלוח</div></footer>

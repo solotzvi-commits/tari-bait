@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>אודות ויצירת קשר | טרי בבית</title><link rel="stylesheet" href="style.css"></head><body>
+<div id="siteHeader"></div><main class="page">
+<h1>אודות טרי בבית</h1>
+<p>אנחנו חנות ישראלית קטנה עם רעיון פשוט: מוצרים קטנים וחכמים למטבח, במחיר הוגן, עם משלוח חינם ושירות בעברית. בלי מכונות ענק על השיש ובלי אותיות קטנות.</p>
+<p>כל מוצר אצלנו נבחר כי הוא פותר בעיה אמיתית — אוכל שנזרק, עשבים שנובלים, מקפיא שאי אפשר לסגור — ועובר בדיקה לפני שהוא עולה לאתר.</p>
+<h2>יצירת קשר</h2>
+<p id="contactBox">לשאלות על הזמנה, משלוח או החזרה — כתבו לנו ונחזור אליכם בהקדם.</p>
+<!-- TODO Tzvi: למלא מייל/וואטסאפ ב-config.js והם יופיעו כאן אוטומטית -->
+<h2>שעות פעילות</h2>
+<p>ראשון–חמישי, 09:00–17:00. הזמנות באתר מתקבלות 24/7.</p>
+</main><div id="siteFooter"></div>
+<script src="config.js"></script><script src="app.js"></script>
+<script>document.addEventListener("DOMContentLoaded",()=>{const c=[];
+if(STORE.whatsapp)c.push(`<a class="btn" href="https://wa.me/${STORE.whatsapp}">💬 וואטסאפ</a>`);
+if(STORE.orderEmail)c.push(`<a class="btn ghost" href="mailto:${STORE.orderEmail}">✉️ ${STORE.orderEmail}</a>`);
+if(c.length)document.getElementById("contactBox").innerHTML=c.join(" ")})</script>
+</body></html>

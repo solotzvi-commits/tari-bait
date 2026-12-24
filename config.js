@@ -1,0 +1,22 @@
+// ====== הגדרות חנות — לשנות כאן במקום אחד ======
+window.STORE = {
+  name: "טרי בבית",
+  nameEn: "TariBait",
+  tiktok: "https://www.tiktok.com/@baitari.il",
+  instagram: "https://www.instagram.com/baitari.il/",
+  tagline: "טריות שנשארת. בלי מאמץ.",
+  // TODO Tzvi: הדבק כאן את קישור התשלום של Grow (ביט + אשראי) אחרי פתיחת החשבון
+  growPaymentLink: "", // לדוגמה: "https://pay.grow.link/XXXX"
+  // TODO Tzvi: לאן הזמנות מגיעות — מייל / וואטסאפ
+  orderEmail: "tzvibusiness601@gmail.com", // לדוגמה: "orders@example.co.il"
+  whatsapp: "", // לדוגמה: "9725XXXXXXXX" (בלי +)
+  products: {
+    vacuum: { id:"vacuum", name:"ערכת ואקום ידנית", short:"משאבת ואקום USB + 10 שקיות רב־פעמיות", price:119, compareAt:249, img:"assets/vacuum-sealer.jpg", page:"vacuum.html", badge:"הכי נמכר", buy2:199 },
+    herb:   { id:"herb", name:"ערכת עשבי תיבול", short:"3 קפסולות שמירת טריות + מספרי עשבים 5 להבים", price:129, compareAt:189, img:"assets/herb-saver.jpg", page:"herb.html", badge:"", buy2:219 },
+    smoker: { id:"smoker", name:"מעשן קוקטיילים חשמלי", short:"ערכת מתנה + 6 טעמי שבבי עץ", price:199, compareAt:319, img:"assets/cocktail-smoker.webp", page:"smoker.html", badge:"מתנה מושלמת", addonPrice:119 }
+  },
+  bundles: {
+    fresh: { id:"fresh", name:"ערכת טריות מלאה", short:"ואקום + עשבי תיבול", price:219, compareAt:248, img:"assets/vacuum-sealer.jpg" },
+    all:   { id:"all", name:"החבילה המלאה", short:"ואקום + עשבים + מעשן קוקטיילים", price:339, compareAt:447, img:"assets/cocktail-smoker.webp" }
+  }
+};

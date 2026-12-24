@@ -64,3 +64,28 @@ document.addEventListener("DOMContentLoaded",()=>{
   if(h)h.innerHTML=headerHTML(); if(f)f.innerHTML=footerHTML();
   renderCart();
 });
+
+// ===== Visitor counter (Abacus, free, no signup, no cookies, no personal data) =====
+// Counts only: one "visits" per browser session + one per page per session.
+// Nothing about the visitor is sent — just the counter name in the URL.
+// Check counts (read-only, does not increment):
+//   https://abacus.jasoncameron.dev/get/tari-bait-x7k2q9/visits
+//   https://abacus.jasoncameron.dev/get/tari-bait-x7k2q9/page-home  (etc.)
+// Add ?notrack=1 to any store URL to browse without counting yourself.
+(function(){
+  try{
+    if(location.hostname==="localhost"||location.hostname==="127.0.0.1"||location.protocol==="file:")return;
+    if(new URLSearchParams(location.search).has("notrack"))return;
+    if(navigator.webdriver)return;
+    var NS="tari-bait-x7k2q9";
+    var page=(location.pathname.split("/").pop()||"index.html").replace(/\.html$/,"");
+    if(page===""||page==="index")page="home";
+    function hit(key){
+      var sk="tb_counted_"+key;
+      try{ if(sessionStorage.getItem(sk))return; sessionStorage.setItem(sk,"1"); }catch(e){}
+      fetch("https://abacus.jasoncameron.dev/hit/"+NS+"/"+key,{mode:"cors",cache:"no-store",keepalive:true}).catch(function(){});
+    }
+    hit("visits");
+    hit("page-"+page);
+  }catch(e){}
+})();

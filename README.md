@@ -37,3 +37,13 @@
 
 ## בדיקה מקומית
 `python3 -m http.server 8000` בתיקייה, ואז http://localhost:8000
+
+
+## ספירת מבקרים (Abacus, חינם, בלי חשבון)
+מ-2026-12-24 האתר סופר כניסות אנונימית דרך abacus.jasoncameron.dev (בלי עוגיות/פרטים אישיים).
+קריאת המספרים (לא מגדיל את הספירה) — פותחים בדפדפן:
+- ביקורים: https://abacus.jasoncameron.dev/get/tari-bait-x7k2q9/visits
+- עמוד בית: https://abacus.jasoncameron.dev/get/tari-bait-x7k2q9/page-home
+- ואקום/עשבים/מעשן/צנצנות/קופה: page-vacuum / page-herb / page-smoker / page-mason / page-checkout (אותו פורמט)
+- כדי לא לספור את עצמך: הוסף ?notrack=1 לכתובת החנות.
+הספירה היא פעם אחת לביקור (session) לכל עמוד; רענון לא מנפח. בוטים עלולים להיספר חלקית.

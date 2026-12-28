@@ -71,11 +71,14 @@ document.addEventListener("DOMContentLoaded",()=>{
 // Check counts (read-only, does not increment):
 //   https://abacus.jasoncameron.dev/get/tari-bait-x7k2q9/visits
 //   https://abacus.jasoncameron.dev/get/tari-bait-x7k2q9/page-home  (etc.)
-// Add ?notrack=1 to any store URL to browse without counting yourself.
+// Owner: visit once with ?notrack=1 (sticks on device); ?track=1 undoes. Hourly/daily keys d-/h- Asia/Jerusalem.
 (function(){
   try{
     if(location.hostname==="localhost"||location.hostname==="127.0.0.1"||location.protocol==="file:")return;
-    if(new URLSearchParams(location.search).has("notrack"))return;
+    var q=new URLSearchParams(location.search);
+    if(q.has("notrack")){try{localStorage.setItem("tb-notrack","1")}catch(e){} return;}
+    if(q.has("track")){try{localStorage.removeItem("tb-notrack")}catch(e){}}
+    try{if(localStorage.getItem("tb-notrack"))return;}catch(e){}
     if(navigator.webdriver)return;
     var NS="tari-bait-x7k2q9";
     var page=(location.pathname.split("/").pop()||"index.html").replace(/\.html$/,"");
@@ -85,7 +88,10 @@ document.addEventListener("DOMContentLoaded",()=>{
       try{ if(sessionStorage.getItem(sk))return; sessionStorage.setItem(sk,"1"); }catch(e){}
       fetch("https://abacus.jasoncameron.dev/hit/"+NS+"/"+key,{mode:"cors",cache:"no-store",keepalive:true}).catch(function(){});
     }
-    hit("visits");
+    var parts=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Jerusalem",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",hour12:false}).formatToParts(new Date());
+    var gv=function(t){var x=parts.find(function(p){return p.type===t});return x?x.value:"00"};
+    var day=gv("year")+"-"+gv("month")+"-"+gv("day"); var hour=gv("hour")==="24"?"00":gv("hour");
+    hit("visits"); hit("d-"+day); hit("h-"+day+"-"+hour);
     hit("page-"+page);
   }catch(e){}
 })();

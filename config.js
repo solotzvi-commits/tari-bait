@@ -15,12 +15,14 @@ window.STORE = {
     herb:   { id:"herb", name:"ערכת עשבי תיבול", short:"3 קפסולות שמירת טריות + מספרי עשבים 5 להבים", price:129, compareAt:189, img:"assets/herb-saver.jpg", page:"herb.html", badge:"", buy2:219 },
     smoker: { id:"smoker", name:"מעשן קוקטיילים חשמלי", short:"ערכת מתנה + 6 טעמי שבבי עץ", price:199, compareAt:319, img:"assets/cocktail-smoker.webp", page:"smoker.html", badge:"מתנה מושלמת", addonPrice:119 },
     mason:  { id:"mason", name:"ערכת ואקום לצנצנות", short:"מכשיר ואקום חשמלי + 4 צנצנות זכוכית", price:149, compareAt:229, img:"assets/mason-sealer.jpg", page:"mason.html", badge:"חדש", buy2:259 },
-    cutlery:{ id:"cutlery", name:"מתקן סכו״ם מתנקז לכיור", short:"המים מטפטפים ישר לכיור — בלי שלולית על השיש", price:99, compareAt:149, img:"assets/cutlery-holder.svg", page:"cutlery.html", badge:"חדש", buy2:169 }
+    cutlery:{ id:"cutlery", name:"מתקן סכו״ם מתנקז לכיור", short:"המים מטפטפים ישר לכיור — בלי שלולית על השיש", price:99, compareAt:149, img:"assets/cutlery-holder.svg", page:"cutlery.html", badge:"חדש", buy2:169 },
+    board:  { id:"board", name:"קרש חיתוך נירוסטה", short:"לא סופג ריחות, שפה נתפסת על השיש", price:149, compareAt:229, img:"assets/steel-board.svg", page:"board.html", badge:"חדש", buy2:259 }
   },
   bundles: {
     fresh: { id:"fresh", name:"ערכת טריות מלאה", short:"ואקום + עשבי תיבול", price:219, compareAt:248, img:"assets/vacuum-sealer.jpg" },
     all:   { id:"all", name:"החבילה המלאה", short:"ואקום + עשבים + מעשן קוקטיילים", price:339, compareAt:447, img:"assets/cocktail-smoker.webp" },
     jars:  { id:"jars", name:"ערכת מטבח מלאה", short:"ואקום ידני + ואקום לצנצנות", price:239, compareAt:268, img:"assets/mason-sealer.jpg" },
-    sink:  { id:"sink", name:"ערכת כיור מסודר", short:"ואקום ידני + מתקן סכו״ם מתנקז", price:189, compareAt:218, img:"assets/cutlery-holder.svg" }
+    sink:  { id:"sink", name:"ערכת כיור מסודר", short:"ואקום ידני + מתקן סכו״ם מתנקז", price:189, compareAt:218, img:"assets/cutlery-holder.svg" },
+    prep:  { id:"prep", name:"ערכת הכנה", short:"קרש נירוסטה + מתקן סכו״ם מתנקז", price:219, compareAt:248, img:"assets/steel-board.svg" }
   }
 };

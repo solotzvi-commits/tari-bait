@@ -6,9 +6,9 @@
 <div id="siteHeader"></div>
 <main class="wrap">
 <section class="hero"><div>
-<h1>האוכל נשאר טרי.<br><em>המקרר נשאר מסודר.</em></h1>
+<h1>המטבח שלכם<br><em>ברמה אחרת</em></h1>
 <p>שישה מוצרים קטנים שעושים סדר במטבח: ואקום ב־5 שניות, עשבי תיבול שלא נובלים, צנצנות אטומות בלחיצה, סכו״ם שמתנקז ישר לכיור, קרש נירוסטה שלא סופג ריחות, ומתנה אחת שכולם ידברו עליה.</p>
-<div class="cats"><a href="#fresh">🥬 טריות</a><a href="#prep">🔪 הכנה ואירוח</a><a href="#sink">🚰 כיור מסודר</a></div>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px"><a class="btn gold" href="#products">לקניות</a><a class="btn ghost" href="#bundles">החבילות</a></div><div class="cats"><a href="#fresh">🥬 טריות</a><a href="#prep">🔪 הכנה ואירוח</a><a href="#sink">🚰 כיור מסודר</a></div>
 <div class="trust"><span>🚚 משלוח חינם</span><span>💳 ביט / אשראי</span><span>↩️ החזרה 14 יום</span><span>🇮🇱 שירות בעברית</span></div>
 </div><div class="collage"><img src="assets/vacuum-sealer.jpg" alt="ואקום"><img src="assets/steel-board.svg" alt="קרש נירוסטה"><img src="assets/cutlery-holder.svg" alt="מתקן סכו״ם"></div></section>
 
@@ -17,7 +17,7 @@
 <section id="prep" class="catsec"><h3>🔪 הכנה ואירוח</h3><p>חותכים, מגישים ומרשימים.</p><div class="grid" data-cat="board,smoker"></div></section>
 <section id="sink" class="catsec"><h3>🚰 כיור מסודר</h3><p>בלי שלולית על השיש.</p><div class="grid" data-cat="cutlery"></div></section>
 
-<section class="bundle"><div>
+<section class="bundle" id="bundles"><div>
 <h2>🎁 החבילה המלאה — ₪339 במקום ₪447</h2>
 <p>ואקום + עשבי תיבול + מעשן קוקטיילים. או: הוסיפו את המעשן כמתנה לכל הזמנה ב־₪119 בלבד במקום ₪199.</p></div>
 <div><button class="btn gold" onclick="addToCart('all')">הוסיפו את החבילה לסל</button><br><br>
@@ -26,7 +26,7 @@
 <button class="btn ghost" onclick="addToCart('sink')">ערכת כיור מסודר (ואקום+סכו״ם) ₪189</button><br><br>
 <button class="btn ghost" onclick="addToCart('prep')">ערכת הכנה (קרש+סכו״ם) ₪219</button></div></section>
 
-<h2 class="sec">איך זה עובד?</h2>
+<div class="stickybundle"><b>חבילת טריות במחיר מיוחד ₪219</b><button onclick="addToCart('fresh')">לסל</button></div><div class="reviews"><h2>ביקורות לקוחות</h2><p>יופיעו כאן אחרי ההזמנות הראשונות — בלי ביקורות מזויפות.</p></div><h2 class="sec">איך זה עובד?</h2>
 <div class="steps">
 <div class="step"><b>1</b><h3>בוחרים ומשלמים בביט</h3><p>הזמנה בדקה, תשלום מאובטח בביט או אשראי.</p></div>
 <div class="step"><b>2</b><h3>אנחנו שולחים חינם</h3><p>הגעה תוך 7–15 ימי עסקים. ייתכן שההזמנה תגיע במספר חבילות.</p></div>

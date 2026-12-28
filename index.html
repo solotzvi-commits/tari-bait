@@ -8,13 +8,14 @@
 <section class="hero"><div>
 <h1>האוכל נשאר טרי.<br><em>המקרר נשאר מסודר.</em></h1>
 <p>שישה מוצרים קטנים שעושים סדר במטבח: ואקום ב־5 שניות, עשבי תיבול שלא נובלים, צנצנות אטומות בלחיצה, סכו״ם שמתנקז ישר לכיור, קרש נירוסטה שלא סופג ריחות, ומתנה אחת שכולם ידברו עליה.</p>
-<a class="btn" href="#products">למוצרים ↓</a> <a class="btn ghost" href="vacuum.html">הערכה הנמכרת ביותר</a>
+<div class="cats"><a href="#fresh">🥬 טריות</a><a href="#prep">🔪 הכנה ואירוח</a><a href="#sink">🚰 כיור מסודר</a></div>
 <div class="trust"><span>🚚 משלוח חינם</span><span>💳 ביט / אשראי</span><span>↩️ החזרה 14 יום</span><span>🇮🇱 שירות בעברית</span></div>
-</div><img src="assets/vacuum-sealer.jpg" alt="ערכת ואקום ידנית"></section>
+</div><div class="collage"><img src="assets/vacuum-sealer.jpg" alt="ואקום"><img src="assets/steel-board.svg" alt="קרש נירוסטה"><img src="assets/cutlery-holder.svg" alt="מתקן סכו״ם"></div></section>
 
-<h2 class="sec" id="products">המוצרים שלנו</h2>
-<p class="sub">מחיר סופי, כולל משלוח. בלי הפתעות בקופה.</p>
-<div class="grid" id="productGrid"></div>
+<h2 class="sec" id="products">בוחרים לפי הצורך</h2><p class="sub">מחיר סופי, כולל משלוח. בלי הפתעות בקופה.</p>
+<section id="fresh" class="catsec"><h3>🥬 טריות שנשארת</h3><p>אוכל, עשבים וצנצנות — אטום ומסודר.</p><div class="grid" data-cat="vacuum,herb,mason"></div></section>
+<section id="prep" class="catsec"><h3>🔪 הכנה ואירוח</h3><p>חותכים, מגישים ומרשימים.</p><div class="grid" data-cat="board,smoker"></div></section>
+<section id="sink" class="catsec"><h3>🚰 כיור מסודר</h3><p>בלי שלולית על השיש.</p><div class="grid" data-cat="cutlery"></div></section>
 
 <section class="bundle"><div>
 <h2>🎁 החבילה המלאה — ₪339 במקום ₪447</h2>
@@ -42,5 +43,5 @@
 </main>
 <div id="siteFooter"></div>
 <script src="config.js"></script><script src="app.js"></script>
-<script>document.getElementById("productGrid").innerHTML=Object.values(STORE.products).map(productCard).join("")</script>
+<script>document.querySelectorAll("[data-cat]").forEach(g=>g.innerHTML=g.dataset.cat.split(",").map(id=>productCard(STORE.products[id])).join(""))</script>
 </body></html>

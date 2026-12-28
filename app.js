@@ -21,8 +21,9 @@ function addToCart(id,qty=1){
 }
 function setQty(id,q){const it=cart.find(c=>c.id===id);if(!it)return;it.qty=q;if(q<=0)cart=cart.filter(c=>c.id!==id);save();renderCart()}
 function toast(m){const t=$("#toast");if(!t)return;t.textContent=m;t.style.display="block";setTimeout(()=>t.style.display="none",2200)}
-function openCart(){$("#overlay").style.display="block";$("#drawer").classList.add("open")}
-function closeCart(){$("#overlay").style.display="none";$("#drawer").classList.remove("open")}
+function openCart(){const o=$("#overlay"),d=$("#drawer");if(o)o.style.display="block";if(d){d.classList.add("open");d.setAttribute("aria-hidden","false")}}
+function closeCart(){const o=$("#overlay"),d=$("#drawer");if(o)o.style.display="none";if(d){d.classList.remove("open");d.setAttribute("aria-hidden","true")}}
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeCart()});
 function renderCart(){
   const cc=$("#cartCount");if(cc)cc.textContent=cartCount();
   const box=$("#cartItems");if(!box)return;
@@ -47,7 +48,7 @@ function footerHTML(){return `<footer><div class="wrap"><div><div class="logo" s
 <div><b>תשלום מאובטח</b><p>ביט · כרטיס אשראי<br>דרך Grow</p></div></div>
 <div class="wrap" style="margin-top:22px;font-size:13px;opacity:.75">© ${new Date().getFullYear()} ${S.name} · כל המחירים כוללים מע״מ ומשלוח</div></footer>
 <div class="overlay" id="overlay" onclick="closeCart()"></div>
-<aside class="drawer" id="drawer" aria-label="סל קניות"><header><b style="font-size:20px">הסל שלכם</b><button class="qbtn" onclick="closeCart()">✕</button></header>
+<aside class="drawer" id="drawer" aria-label="סל קניות" aria-hidden="true"><header><b style="font-size:20px">הסל שלכם</b><button class="qbtn" onclick="closeCart()">✕</button></header>
 <div class="items" id="cartItems"></div><div class="upsell" id="upsell"></div>
 <div class="foot"><div class="total"><span>סה״כ</span><span id="cartTotal">₪0</span></div>
 <p class="ship">✓ משלוח חינם · הגעה תוך 7–15 ימי עסקים</p>
@@ -62,6 +63,7 @@ function productCard(p){return `<article class="card"><a class="ph" href="${p.pa
 document.addEventListener("DOMContentLoaded",()=>{
   const h=$("#siteHeader"),f=$("#siteFooter");
   if(h)h.innerHTML=headerHTML(); if(f)f.innerHTML=footerHTML();
+  closeCart();
   renderCart();
 });
 
